@@ -88,6 +88,14 @@ h2 .ouro{color:var(--gold2)}
 .selo{border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;font-size:.85rem;color:var(--mut)}
 .selo b{color:var(--gold2)}
 
+.videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem}
+.video-card{display:block;text-decoration:none;background:linear-gradient(160deg,#1a1405,#141414 55%);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.video-card:hover{border-color:var(--gold)}
+.video-card .play{width:52px;height:52px;border-radius:50%;background:var(--gold);color:#111;display:grid;place-items:center;font-size:1.25rem;margin-bottom:.9rem}
+.video-card h3{font-size:1.15rem;margin-bottom:.35rem}
+.video-card p{color:var(--mut);font-size:.98rem}
+.video-card .ver{display:inline-block;margin-top:.9rem;color:var(--gold2);font-weight:800}
+
 .redes{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:.8rem}
 .redes a{text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;
   padding:.95rem 1rem;font-weight:700;text-align:center}
@@ -121,6 +129,7 @@ a:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
     <nav aria-label="Seções da página">
       <a href="#servicos">Serviços</a>
       <a href="#para-quem">Para quem</a>
+      <a href="#videos">Vídeos</a>
       <a href="#sobre">Sobre</a>
       <a href="#contato">Contato</a>
     </nav>
@@ -281,8 +290,34 @@ a:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
     </div>
   </section>
 
+  <!-- VÍDEOS NO YOUTUBE -->
+  <section id="videos">
+    <div class="wrap">
+      <h2>Vídeos no <span class="ouro">YouTube</span></h2>
+      <p class="sec-lead">Dicas práticas de segurança e cibersegurança em vídeo:
+        episódios completos e a série Dica de Hoje, para proteger sua família,
+        seu condomínio e sua empresa — do portão ao Wi-Fi.</p>
+      <div class="videos">
+        <a class="video-card" href="https://www.youtube.com/@phantrongestaoemseguranca" target="_blank" rel="noopener">
+          <span class="play" aria-hidden="true">▶</span>
+          <h3>Canal Phantron no YouTube</h3>
+          <p>Inscreva-se e ative as notificações para receber cada vídeo novo
+            de segurança e cibersegurança.</p>
+          <span class="ver">Assistir no YouTube →</span>
+        </a>
+        <a class="video-card" href="https://www.youtube.com/playlist?list=PLIpEF6I8A10M" target="_blank" rel="noopener">
+          <span class="play" aria-hidden="true">▶</span>
+          <h3>Playlist: Dica de Hoje | Phantron</h3>
+          <p>Vídeos curtos e diretos contra golpes e descuidos do dia a dia:
+            Pix falso, boleto falso, WhatsApp clonado, senhas e muito mais.</p>
+          <span class="ver">Ver a playlist →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- REDES -->
-  <section>
+  <section style="background:var(--bg2);border-block:1px solid var(--line)">
     <div class="wrap">
       <h2>Acompanhe a <span class="ouro">Phantron</span></h2>
       <p class="sec-lead">Dica de Hoje e conteúdos práticos de segurança e
