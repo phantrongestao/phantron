@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Phantron | Gestão em Segurança e Cibersegurança — Brasília, DF</title>
+<meta name="description" content="Phantron Gestão em Segurança e Cibersegurança: consultoria e gestão, planejamento estratégico, supervisão, treinamento e gestão de riscos para condomínios e empresas em Brasília, DF. Disciplina | Estratégia | Resultados.">
+<meta name="theme-color" content="#0a0a0a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Phantron | Gestão em Segurança e Cibersegurança">
+<meta property="og:description" content="Consultoria e gestão em segurança e cibersegurança para condomínios e empresas em Brasília, DF. Planejamento • Controle • Proteção.">
+<meta property="og:image" content="logo.png">
+<link rel="icon" href="logo.png" type="image/png">
+<style>
+:root{
+  --bg:#0a0a0a; --bg2:#111111; --card:#161616; --line:#2a2a2a;
+  --gold:#d4a017; --gold2:#f2c94c; --ink:#f5f1e6; --mut:#c9c2b2; --mut2:#9a9588;
+  --radius:18px;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:1.05rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:68rem;margin:auto;padding:0 1.25rem}
+
+/* topo */
+.top{position:sticky;top:0;z-index:20;background:rgba(10,10,10,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top-in{display:flex;align-items:center;gap:.75rem;padding:.65rem 0}
+.top img{width:42px;height:42px;border-radius:10px;object-fit:cover}
+.top b{letter-spacing:.14em;font-size:.95rem}
+.top span{display:block;font-size:.72rem;color:var(--gold2);letter-spacing:.08em;font-weight:600}
+.top nav{margin-left:auto;display:flex;gap:1.1rem;font-size:.92rem}
+.top nav a{text-decoration:none;color:var(--mut)}
+.top nav a:hover{color:var(--gold2)}
+@media(max-width:640px){.top nav{display:none}}
+
+/* hero */
+.hero{padding:3.2rem 0 2.6rem;text-align:center;background:
+  radial-gradient(60rem 28rem at 50% -8rem,rgba(212,160,23,.20),transparent 60%),
+  linear-gradient(180deg,#0d0d0d,#0a0a0a)}
+.hero img.logo{width:min(210px,52vw);margin:0 auto 1.2rem;border-radius:26px;box-shadow:0 18px 50px rgba(0,0,0,.6),0 0 0 1px var(--line)}
+.eyebrow{color:var(--gold2);font-weight:700;letter-spacing:.22em;font-size:.78rem;text-transform:uppercase}
+h1{font-size:clamp(2.6rem,9vw,4.6rem);line-height:1.02;letter-spacing:.06em;margin:.45rem 0 .35rem}
+.sub{font-size:clamp(1.15rem,4vw,1.6rem);font-weight:650;color:var(--gold2)}
+.lead{max-width:42rem;margin:1rem auto 0;color:var(--mut)}
+.slogan{margin-top:1.1rem;font-weight:700;letter-spacing:.06em}
+.slogan i{color:var(--gold);font-style:normal;padding:0 .25rem}
+.cta{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:1.7rem}
+.btn{display:inline-block;text-decoration:none;font-weight:800;padding:.95rem 1.5rem;border-radius:999px;border:1px solid var(--gold)}
+.btn-zap{background:var(--gold);color:#111}
+.btn-zap:hover{background:var(--gold2)}
+.btn-ghost{color:var(--gold2);background:transparent}
+.btn-ghost:hover{background:rgba(212,160,23,.12)}
+.faixa{height:10px;background:repeating-linear-gradient(135deg,var(--gold) 0 16px,#111 16px 32px)}
+
+section{padding:3rem 0}
+h2{font-size:clamp(1.6rem,5vw,2.2rem);line-height:1.15;margin-bottom:.5rem}
+h2 .ouro{color:var(--gold2)}
+.sec-lead{color:var(--mut);max-width:44rem;margin-bottom:1.6rem}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15.5rem,1fr));gap:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem}
+.card .ico{width:44px;height:44px;border-radius:12px;background:rgba(212,160,23,.14);color:var(--gold2);
+  display:grid;place-items:center;font-size:1.3rem;margin-bottom:.8rem}
+.card h3{font-size:1.12rem;margin-bottom:.35rem}
+.card p{color:var(--mut);font-size:.98rem}
+
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:720px){.duo{grid-template-columns:1fr}}
+.duo .card ul{list-style:none;padding:0;margin-top:.6rem}
+.duo .card li{padding:.45rem 0;border-top:1px solid var(--line);color:var(--mut)}
+.duo .card li::before{content:"▸ ";color:var(--gold);font-weight:800}
+
+.passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1rem;counter-reset:passo}
+.passo{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.passo::before{counter-increment:passo;content:counter(passo);display:grid;place-items:center;width:38px;height:38px;
+  border-radius:50%;background:var(--gold);color:#111;font-weight:900;margin-bottom:.7rem}
+.passo h3{font-size:1.05rem;margin-bottom:.3rem}
+.passo p{color:var(--mut);font-size:.96rem}
+
+.sobre{display:grid;grid-template-columns:200px 1fr;gap:1.6rem;align-items:start}
+@media(max-width:640px){.sobre{grid-template-columns:1fr}.sobre img{width:160px}}
+.sobre img{border-radius:22px;border:1px solid var(--line)}
+.sobre p{color:var(--mut);margin-bottom:.8rem}
+.sobre p b{color:var(--ink)}
+.seloss{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.selo{border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;font-size:.85rem;color:var(--mut)}
+.selo b{color:var(--gold2)}
+
+.redes{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:.8rem}
+.redes a{text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:.95rem 1rem;font-weight:700;text-align:center}
+.redes a:hover{border-color:var(--gold);color:var(--gold2)}
+
+.contato{background:linear-gradient(180deg,#141005,#0d0d0d);border-top:1px solid var(--line);text-align:center}
+.contato .lead{margin-inline:auto}
+.contato p.linha{margin-top:1rem;color:var(--mut)}
+.contato a{color:var(--gold2);font-weight:700;text-decoration:none}
+.contato a:hover{text-decoration:underline}
+
+footer{padding:2rem 0 6.5rem;text-align:center;color:var(--mut2);font-size:.9rem;border-top:1px solid var(--line)}
+footer b{color:var(--mut);letter-spacing:.12em}
+
+/* botão fixo WhatsApp */
+.zap-fixo{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:30;
+  display:flex;align-items:center;gap:.55rem;background:#22c55e;color:#062b14;text-decoration:none;
+  font-weight:900;padding:.9rem 1.25rem;border-radius:999px;box-shadow:0 12px 32px rgba(0,0,0,.55)}
+.zap-fixo:hover{background:#4ade80}
+.zap-fixo svg{width:22px;height:22px;fill:currentColor;flex:none}
+@media(max-width:480px){.zap-fixo span{display:none}.zap-fixo{padding:1rem;border-radius:50%}}
+a:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <img src="logo.png" alt="Logo da Phantron — pantera dourada em escudo preto">
+    <div><b>PHANTRON</b><span>SEGURANÇA E CIBERSEGURANÇA</span></div>
+    <nav aria-label="Seções da página">
+      <a href="#servicos">Serviços</a>
+      <a href="#para-quem">Para quem</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap">
+      <img class="logo" src="logo.png" alt="Pantera dourada em escudo preto — símbolo da Phantron">
+      <p class="eyebrow">Brasília, DF</p>
+      <h1>PHANTRON</h1>
+      <p class="sub">Gestão em Segurança e Cibersegurança</p>
+      <p class="lead">Consultoria e gestão para condomínios e empresas que querem
+        proteger pessoas, patrimônio e dados — do portão ao Wi-Fi.</p>
+      <p class="slogan">Disciplina <i>|</i> Estratégia <i>|</i> Resultados</p>
+      <div class="cta">
+        <a class="btn btn-zap" href="https://wa.me/5561984633556" target="_blank" rel="noopener">Falar no WhatsApp</a>
+        <a class="btn btn-ghost" href="#servicos">Ver serviços</a>
+      </div>
+    </div>
+  </div>
+  <div class="faixa" aria-hidden="true"></div>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos">
+    <div class="wrap">
+      <h2>Como a Phantron <span class="ouro">ajuda</span></h2>
+      <p class="sec-lead">Planejamento • Controle • Proteção. Segurança tratada como gestão:
+        procedimento claro, equipe orientada e risco sob controle.</p>
+      <div class="grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>Consultoria em segurança e cibersegurança</h3>
+          <p>Avaliação do cenário atual e recomendações práticas para fechar as
+            brechas — na portaria, nas câmeras e nos celulares da equipe.</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🗂️</div>
+          <h3>Planejamento estratégico</h3>
+          <p>Plano de segurança sob medida: acessos, rotinas, equipamentos e
+            prioridades, com ordem de execução e responsáveis definidos.</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">👁️</div>
+          <h3>Supervisão</h3>
+          <p>Acompanhamento de rotinas e procedimentos para o combinado sair do
+            papel: escala, rondas, registros e passagem de turno conferidos.</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎓</div>
+          <h3>Treinamento</h3>
+          <p>Capacitação de porteiros, vigilantes e equipes administrativas:
+            atendimento, controle de acesso, prevenção de golpes e emergências.</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚠️</div>
+          <h3>Gestão de riscos</h3>
+          <p>Identificação e tratamento dos riscos que mais geram prejuízo:
+            invasões, furtos, fraudes digitais, Pix falso e vazamento de dados.</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📹</div>
+          <h3>Segurança eletrônica e digital</h3>
+          <p>Orientação sobre CFTV, controle de acesso, senhas, Wi-Fi de
+            visitantes e boas práticas contra golpes por mensagem.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARA QUEM -->
+  <section id="para-quem" style="background:var(--bg2);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <h2>Para <span class="ouro">quem</span> é</h2>
+      <p class="sec-lead">Atendimento em Brasília, DF, para quem responde pela
+        segurança de pessoas e patrimônio no dia a dia.</p>
+      <div class="duo">
+        <article class="card">
+          <h3>🏢 Condomínios</h3>
+          <ul>
+            <li>Síndicos e administradoras</li>
+            <li>Portaria, garagem e áreas comuns organizadas</li>
+            <li>Regras claras para visitantes e entregas</li>
+            <li>Equipe treinada e escala com reserva</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>🏬 Empresas</h3>
+          <ul>
+            <li>Gestores e donos de negócio</li>
+            <li>Controle de acesso e proteção de dados</li>
+            <li>Prevenção de golpes e fraudes digitais</li>
+            <li>Rotinas de abertura, fechamento e emergência</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section>
+    <div class="wrap">
+      <h2>Como <span class="ouro">funciona</span></h2>
+      <p class="sec-lead">Sem complicação: conversa, avaliação, plano e acompanhamento.</p>
+      <div class="passos">
+        <article class="passo">
+          <h3>Conversa inicial</h3>
+          <p>Você chama no WhatsApp e conta o cenário: condomínio ou empresa,
+            tamanho da equipe e o que mais preocupa.</p>
+        </article>
+        <article class="passo">
+          <h3>Avaliação</h3>
+          <p>Levantamento dos pontos fortes e das brechas: acessos, câmeras,
+            procedimentos, equipe e parte digital.</p>
+        </article>
+        <article class="passo">
+          <h3>Plano de ação</h3>
+          <p>Recomendações priorizadas, com o que fazer primeiro, quem faz e
+            como conferir se foi feito.</p>
+        </article>
+        <article class="passo">
+          <h3>Acompanhamento</h3>
+          <p>Supervisão e treinamento para manter o padrão: segurança boa é
+            rotina, não improviso.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre" style="background:var(--bg2);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <h2>Sobre a <span class="ouro">Phantron</span></h2>
+      <div class="sobre" style="margin-top:1.4rem">
+        <img src="logo.png" alt="Logo da Phantron — pantera dourada em escudo preto">
+        <div>
+          <p>A Phantron é conduzida por <b>Anderson Souza</b>, profissional de
+            segurança com <b>experiência desde 2003</b> em vigilância patrimonial,
+            portaria, controle de acesso, monitoramento eletrônico e supervisão
+            de equipes em Brasília, DF.</p>
+          <p>Formações incluem cursos da <b>Academia Nacional de Polícia (Polícia
+            Federal)</b> — Didática para Instrutores de Formação de Vigilantes e
+            Capacitação em Atendimento ao Cidadão —, extensão em
+            <b>Segurança Pessoal Privada</b>, monitoramento eletrônico e CFTV e
+            comunicação estratégica e trabalho em equipe.</p>
+          <p>A proposta é simples: transformar experiência operacional em
+            orientação prática para síndicos e gestores. <b>Segurança completa,
+            do portão ao Wi-Fi.</b></p>
+          <div class="seloss" aria-label="Destaques">
+            <span class="selo">Experiência desde <b>2003</b></span>
+            <span class="selo">Formações <b>Polícia Federal</b></span>
+            <span class="selo">Atendimento em <b>Brasília, DF</b></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REDES -->
+  <section>
+    <div class="wrap">
+      <h2>Acompanhe a <span class="ouro">Phantron</span></h2>
+      <p class="sec-lead">Dica de Hoje e conteúdos práticos de segurança e
+        cibersegurança, todos os dias nas redes.</p>
+      <nav class="redes" aria-label="Redes sociais da Phantron">
+        <a href="https://www.instagram.com/phantrongestaoemseguranca/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/profile.php?id=61597752463589" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.tiktok.com/@phantronseguranca" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://www.youtube.com/@phantrongestaoemseguranca" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.linkedin.com/in/anderson-souza-467771458/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://x.com/PhantronGestao" target="_blank" rel="noopener">X</a>
+        <a href="https://www.threads.com/@phantrongestaoemseguranca" target="_blank" rel="noopener">Threads</a>
+        <a href="https://linktr.ee/phantrongestaoemseguranca" target="_blank" rel="noopener">Linktree</a>
+      </nav>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato" class="contato">
+    <div class="wrap">
+      <h2>Quer uma avaliação do seu <span class="ouro">condomínio ou empresa</span>?</h2>
+      <p class="lead">Chama no WhatsApp, conta o cenário e a gente combina o
+        próximo passo. Sem compromisso.</p>
+      <div class="cta">
+        <a class="btn btn-zap" href="https://wa.me/5561984633556" target="_blank" rel="noopener">Falar no WhatsApp</a>
+      </div>
+      <p class="linha">WhatsApp: <a href="https://wa.me/5561984633556" target="_blank" rel="noopener">(61) 98463-3556</a><br>
+      E-mail: <a href="mailto:phantrongestao@gmail.com">phantrongestao@gmail.com</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>PHANTRON</b><br>
+    Gestão em Segurança e Cibersegurança — Brasília, DF<br>
+    Disciplina | Estratégia | Resultados<br>
+    Planejamento • Controle • Proteção
+  </div>
+</footer>
+
+<a class="zap-fixo" href="https://wa.me/5561984633556" target="_blank" rel="noopener" aria-label="Falar com a Phantron no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4.6 27l5.6-1.4a12 12 0 0 0 5.8 1.5h.1c6.6 0 12-5.3 12-11.9C28.1 8.3 22.6 3 16 3zm0 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4a9.8 9.8 0 0 1-1.5-5.2C6.2 9.5 10.6 5.1 16 5.1S25.8 9.5 25.8 15 21.4 24.8 16 24.8zm5.4-7.3c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>
+  <span>WhatsApp</span>
+</a>
+
+</body>
+</html>
